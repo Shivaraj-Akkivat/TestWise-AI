@@ -1,0 +1,22 @@
+Playwright QA Testing Knowledge Base
+
+== What is Playwright ==
+Playwright is an open-source automation framework by Microsoft for testing web applications. It supports Chromium, Firefox, and WebKit browsers. Playwright lets QA engineers write tests that simulate real user actions like clicking, typing, and navigation.
+
+== Locators ==
+A locator tells Playwright which element to act on. The recommended locators are getByRole, getByLabel, getByText, and getByPlaceholder. Using role-based locators makes tests more stable because they match how real users perceive the page. Locator example: page.get_by_role("button", name="Submit").
+
+== Auto-waiting ==
+Playwright automatically waits for elements to be ready before acting. This removes the need for manual sleeps. Auto-waiting waits for the element to be visible, enabled, and stable. This greatly reduces flaky tests compared to fixed time waits.
+
+== Assertions ==
+Playwright provides web-first assertions such as expect(page).toHaveTitle() and expect(locator).toBeVisible(). These assertions retry automatically until a condition is met or a timeout occurs. They are the recommended way to verify page state.
+
+== Page Object Model ==
+The Page Object Model (POM) is a design pattern that groups page elements and actions into reusable classes. POM reduces duplicated code and makes tests easier to maintain. Each page of the application gets one Page Object class.
+
+== Fixtures ==
+Fixtures provide setup and teardown for tests. Playwright fixtures include page, context, and browser. The page fixture creates a fresh browser page for each test, ensuring tests stay independent. Fixtures are requested as test function arguments.
+
+== Trace Viewer ==
+The Trace Viewer records screenshots, actions, and DOM snapshots of a test run. It helps engineers debug failures after the fact. Traces are enabled with the trace option. Trace Viewer is valuable for diagnosing intermittent failures.

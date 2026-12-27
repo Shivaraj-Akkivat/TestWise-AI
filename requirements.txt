@@ -1,0 +1,17 @@
+# Core LLM & RAG
+google-generativeai
+langchain
+langchain-google-genai
+chromadb
+
+# Evaluation
+ragas
+deepeval
+
+# Data & UI
+pandas
+streamlit
+
+# Config & Testing
+python-dotenv
+pytest

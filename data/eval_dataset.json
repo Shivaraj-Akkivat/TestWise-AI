@@ -1,0 +1,27 @@
+[
+  {
+    "question": "What is Playwright and who makes it?",
+    "expected_answer": "Playwright is an open-source web automation and testing framework made by Microsoft that supports Chromium, Firefox, and WebKit.",
+    "reference_context": "Playwright is an open-source automation framework by Microsoft for testing web applications. It supports Chromium, Firefox, and WebKit browsers."
+  },
+  {
+    "question": "Which locators does Playwright recommend?",
+    "expected_answer": "getByRole, getByLabel, getByText, and getByPlaceholder, with role-based locators preferred for stability.",
+    "reference_context": "The recommended locators are getByRole, getByLabel, getByText, and getByPlaceholder. Using role-based locators makes tests more stable."
+  },
+  {
+    "question": "How does Playwright avoid flaky tests from timing?",
+    "expected_answer": "Through auto-waiting, it waits for elements to be visible, enabled, and stable before acting, removing the need for manual sleeps.",
+    "reference_context": "Playwright automatically waits for elements to be ready before acting. Auto-waiting waits for the element to be visible, enabled, and stable."
+  },
+  {
+    "question": "What is the Page Object Model?",
+    "expected_answer": "A design pattern that groups page elements and actions into reusable classes, reducing duplication and easing maintenance.",
+    "reference_context": "The Page Object Model (POM) groups page elements and actions into reusable classes. POM reduces duplicated code and makes tests easier to maintain."
+  },
+  {
+    "question": "What does the Trace Viewer help with?",
+    "expected_answer": "It records screenshots, actions, and DOM snapshots to help debug and diagnose failures, especially intermittent ones.",
+    "reference_context": "The Trace Viewer records screenshots, actions, and DOM snapshots of a test run. It helps engineers debug failures after the fact."
+  }
+]

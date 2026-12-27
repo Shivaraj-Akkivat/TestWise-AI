@@ -1,0 +1,16 @@
+Test Automation Best Practices
+
+== Test Pyramid ==
+The test pyramid is a model that shows the ideal distribution of automated tests. Unit tests form the base (most numerous), integration tests are in the middle, and end-to-end tests are at the top (fewest). This structure keeps the test suite fast and maintainable. Unit tests should run in milliseconds, integration tests in seconds, and E2E tests in minutes.
+
+== Flaky Tests ==
+Flaky tests are tests that pass and fail intermittently without code changes. They erode trust in the test suite and waste debugging time. Common causes include timing issues, shared state, and unstable test environments. Fix flaky tests immediately - do not ignore or skip them. Use retries sparingly and only as a temporary measure while investigating the root cause.
+
+== Test Data Management ==
+Tests should not depend on production data or shared mutable state. Use factories, fixtures, or builders to create test data. Each test should set up its own data and clean up afterward. Avoid tests that modify shared databases or files unless you can guarantee isolation. Data-driven tests should use parameterization to avoid duplication.
+
+== CI/CD Integration ==
+Automated tests should run on every pull request and merge to main. The test suite should complete within 10 minutes to keep feedback fast. Use parallel test execution when possible. Fail builds immediately when tests fail - do not allow merging broken code. Track test flakiness over time and address trends before they become problems.
+
+== Code Review for Tests ==
+Tests are production code and deserve the same review rigor. Review test readability, coverage, and maintainability. Check that tests are isolated, deterministic, and fast. Look for anti-patterns like testing implementation details instead of behavior. Encourage clear test names that describe what is being tested and the expected outcome.
